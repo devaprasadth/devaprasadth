@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" width="900" height="540">
+  <style>
+    text { font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace; font-size: 14px; fill: #b8c7cc; }
+    .a { fill: #00e5c3; }
+    .d { fill: #5f7a82; }
+    .w { fill: #ffffff; font-weight: bold; }
+    .in { opacity: 0; animation: in .6s ease-out forwards; }
+    .spin { transform-origin: 150px 196px; animation: spin 24s linear infinite; }
+    .rev { animation: spin 16s linear infinite reverse; }
+    .flow { stroke-dasharray: 6 8; animation: flow 1.2s linear infinite; }
+    .pulse { animation: pulse 2.4s ease-in-out infinite; }
+    @keyframes in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    @keyframes flow { to { stroke-dashoffset: -14; } }
+    @keyframes pulse { 50% { opacity: .25; } }
+  </style>
+
+  <!-- Window -->
+  <rect x="1" y="1" width="898" height="538" rx="14" fill="#0a1317" stroke="#173038" stroke-width="2"/>
+  <path d="M2 40H898" stroke="#173038"/>
+  <circle cx="24" cy="21" r="5" fill="#00e5c3"/>
+  <circle cx="42" cy="21" r="5" fill="#00796b"/>
+  <circle cx="60" cy="21" r="5" fill="#24444d"/>
+  <text x="450" y="26" text-anchor="middle" class="d">deva@cachyos : ~ (zsh)</text>
+
+  <!-- Typed command -->
+  <clipPath id="type">
+    <rect x="32" y="56" width="0" height="28">
+      <animate attributeName="width" from="0" to="300" dur="1.2s" fill="freeze"/>
+    </rect>
+  </clipPath>
+  <text x="32" y="76" clip-path="url(#type)"><tspan class="a">❯</tspan> fastfetch --profile deva</text>
+
+  <!-- Rotating emblem -->
+  <g fill="none" stroke-linejoin="round">
+    <path class="spin" d="M150 106L228 151V241L150 286L72 241V151Z" stroke="#00796b" stroke-width="2" stroke-dasharray="60 30"/>
+    <path class="spin rev" d="M150 126L211 161V231L150 266L89 231V161Z" stroke="#00e5c3" stroke-width="3" stroke-dasharray="120 62"/>
+    <path d="M150 148L192 172V220L150 244L108 220V172Z" fill="#102a31"/>
+  </g>
+  <text x="150" y="207" text-anchor="middle" class="w" style="font-size:30px">DP</text>
+
+  <!-- Identity -->
+  <g class="in" style="animation-delay:1.2s">
+    <text x="300" y="122" class="w" style="font-size:24px">Deva Prasath</text>
+    <text x="300" y="146" class="a">Software Developer</text>
+    <path d="M300 162H868" stroke="#173038"/>
+  </g>
+  <g class="in" style="animation-delay:1.5s">
+    <text x="300" y="190" class="a">OS</text><text x="400" y="190">CachyOS x86_64</text>
+    <text x="300" y="216" class="a">Shell</text><text x="400" y="216">zsh</text>
+    <text x="300" y="242" class="a">Editor</text><text x="400" y="242">VS Code</text>
+    <text x="300" y="268" class="a">Focus</text><text x="400" y="268">Linux, cloud and reliable software</text>
+  </g>
+
+  <!-- Panels -->
+  <g fill="#0e1c21" stroke="#173038">
+    <rect x="32" y="310" width="408" height="174" rx="8"/>
+    <rect x="460" y="310" width="408" height="174" rx="8"/>
+  </g>
+
+  <text x="48" y="338" class="w">processes</text>
+  <text x="48" y="362" class="d">PID</text>
+  <text x="104" y="362" class="d">NAME</text>
+  <text x="330" y="362" class="d">STATE</text>
+  <g class="in" style="animation-delay:1.9s"><text x="48" y="388">001</text><text x="104" y="388">python</text><text x="330" y="388" class="a">running</text></g>
+  <g class="in" style="animation-delay:2.1s"><text x="48" y="414">002</text><text x="104" y="414">javascript</text><text x="330" y="414" class="a">running</text></g>
+  <g class="in" style="animation-delay:2.3s"><text x="48" y="440">003</text><text x="104" y="440">aws</text><text x="330" y="440">learning</text></g>
+  <g class="in" style="animation-delay:2.5s"><text x="48" y="466">004</text><text x="104" y="466">linux</text><text x="330" y="466">learning</text></g>
+
+  <text x="476" y="338" class="w">pipeline</text>
+  <path class="flow" d="M510 405H818" stroke="#00e5c3" stroke-width="2" fill="none"/>
+  <g fill="#0a1317" stroke="#00e5c3" stroke-width="2">
+    <circle cx="510" cy="405" r="16"/>
+    <circle cx="613" cy="405" r="16"/>
+    <circle cx="716" cy="405" r="16"/>
+    <circle cx="818" cy="405" r="16"/>
+  </g>
+  <circle class="pulse" cx="818" cy="405" r="7" fill="#00e5c3"/>
+  <g text-anchor="middle">
+    <text x="510" y="448">learn</text>
+    <text x="613" y="448">build</text>
+    <text x="716" y="448">test</text>
+    <text x="818" y="448">ship</text>
+  </g>
+
+  <text x="32" y="516"><tspan class="a">❯</tspan> <tspan class="pulse a">█</tspan></text>
+</svg>
